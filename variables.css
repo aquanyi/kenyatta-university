@@ -1,0 +1,42 @@
+:root {
+  /* High-Tech Brand Colors */
+  --ku-blue: #2E5BFF;
+  --ku-blue-glow: rgba(46, 91, 255, 0.5);
+  --ku-cyan: #00F2FF;
+  --ku-gold: #FFD700;
+  --ku-red: #FF3B30;
+
+  /* Tech Dark Theme */
+  --bg-body: #0A0B10;
+  --bg-card: rgba(23, 25, 35, 0.7);
+  --bg-card-hover: rgba(30, 32, 45, 0.9);
+  --text-main: #FFFFFF;
+  --text-secondary: #94A3B8;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-focus: rgba(46, 91, 255, 0.4);
+
+  /* Status Colors */
+  --success: #00F59B;
+  --warning: #FFD60A;
+  --error: #FF453A;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Glassmorphism & Effects */
+  --glass-bg: rgba(23, 25, 35, 0.6);
+  --glass-blur: blur(12px);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --tech-gradient: linear-gradient(135deg, #2E5BFF 0%, #00F2FF 100%);
+  
+  /* Modern Shadows */
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(46, 91, 255, 0.2);
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+}

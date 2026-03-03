@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenyatta University Sports Management System</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #003366 0%, #0055aa 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .message-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 500px;
+        }
+
+        .message-box h2 {
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .message-box p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+
+        .btn {
+            background: #003366;
+            color: white;
+            padding: 12px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #0055aa;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="message-box">
+        <h2><i class="fas fa-info-circle" style="color: #0055aa;"></i> Registration Moved</h2>
+        <p>The registration form is now part of our main application with the <strong>Kenyatta University branding and
+                logo</strong>.</p>
+        <p>Click below to access the full registration form with all features:</p>
+        <a href="../index.html" class="btn">
+            <i class="fas fa-arrow-right"></i> Go to Registration
+        </a>
+        <p style="margin-top: 20px; font-size: 12px; color: #999;">
+            You will be redirected automatically in <span id="countdown">3</span> seconds...
+        </p>
+    </div>
+
+    <script>
+        let seconds = 3;
+        const countdownEl = document.getElementById('countdown');
+        const interval = setInterval(() => {
+            seconds--;
+            countdownEl.textContent = seconds;
+            if (seconds <= 0) {
+                clearInterval(interval);
+                window.location.href = '../index.html#register';
+            }
+        }, 1000);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports - KU Sports System</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand-section">
+                <img src="../assets/ku-logo.png" alt="KU Logo" class="brand-logo"
+                    onerror="this.src='https://placehold.co/100x100?text=KU'">
+                <div class="brand-text">
+                    <h1>Kenyatta<br>University</h1>
+                    <span>Sports Management</span>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="../index.html" class="nav-item">
+                    <i class="fas fa-home nav-icon"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="athletes.html" class="nav-item">
+                    <i class="fas fa-running nav-icon"></i>
+                    <span>Athletes</span>
+                </a>
+                <a href="sports.html" class="nav-item active">
+                    <i class="fas fa-basketball-ball nav-icon"></i>
+                    <span>Sports & Teams</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-medal nav-icon"></i>
+                    <span>Results</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-calendar nav-icon"></i>
+                    <span>Events</span>
+                </a>
+                <div style="flex: 1;"></div>
+                <a href="login.html" class="nav-item" style="color: var(--error);">
+                    <i class="fas fa-sign-out-alt nav-icon"></i>
+                    <span>Logout</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title">
+                    <small>Management</small>
+                    <h2>Sports & Teams</h2>
+                </div>
+
+                <div class="header-actions">
+                    <button class="btn-primary" style="display: flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-plus"></i> New Sport
+                    </button>
+                    <div class="profile-pic"
+                        style="background-image: url('https://i.pravatar.cc/150?img=12'); background-size: cover;">
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-container">
+                <div class="animate-fade-in content-section">
+
+                    <div class="sports-grid">
+                        <!-- Card 1 -->
+                        <div class="sport-card">
+                            <div class="sport-img">
+                                <i class="fas fa-futbol" style="color: var(--text-secondary);"></i>
+                            </div>
+                            <div class="sport-content">
+                                <h3>Football</h3>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">Men &
+                                    Women Teams</p>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span style="font-weight: 700; color: var(--ku-blue);">45 Athletes</span>
+                                    <button
+                                        style="border: 1px solid var(--border-color); background: transparent; padding: 6px 12px; border-radius: 6px; cursor:pointer;">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="sport-card">
+                            <div class="sport-img">
+                                <i class="fas fa-basketball-ball" style="color: var(--text-secondary);"></i>
+                            </div>
+                            <div class="sport-content">
+                                <h3>Basketball</h3>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">Men &
+                                    Women Teams</p>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span style="font-weight: 700; color: var(--ku-blue);">32 Athletes</span>
+                                    <button
+                                        style="border: 1px solid var(--border-color); background: transparent; padding: 6px 12px; border-radius: 6px; cursor:pointer;">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="sport-card">
+                            <div class="sport-img">
+                                <i class="fas fa-running" style="color: var(--text-secondary);"></i>
+                            </div>
+                            <div class="sport-content">
+                                <h3>Athletics</h3>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">Track &
+                                    Field</p>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span style="font-weight: 700; color: var(--ku-blue);">58 Athletes</span>
+                                    <button
+                                        style="border: 1px solid var(--border-color); background: transparent; padding: 6px 12px; border-radius: 6px; cursor:pointer;">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="sport-card">
+                            <div class="sport-img">
+                                <i class="fas fa-swimmer" style="color: var(--text-secondary);"></i>
+                            </div>
+                            <div class="sport-content">
+                                <h3>Swimming</h3>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">
+                                    University Team</p>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span style="font-weight: 700; color: var(--ku-blue);">18 Athletes</span>
+                                    <button
+                                        style="border: 1px solid var(--border-color); background: transparent; padding: 6px 12px; border-radius: 6px; cursor:pointer;">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="sport-card">
+                            <div class="sport-img">
+                                <i class="fas fa-football-ball" style="color: var(--text-secondary);"></i>
+                            </div>
+                            <div class="sport-content">
+                                <h3>Rugby</h3>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">Blak Blad
+                                </p>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span style="font-weight: 700; color: var(--ku-blue);">40 Athletes</span>
+                                    <button
+                                        style="border: 1px solid var(--border-color); background: transparent; padding: 6px 12px; border-radius: 6px; cursor:pointer;">View</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
